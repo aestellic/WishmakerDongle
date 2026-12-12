@@ -508,7 +508,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "mb_adv_1.0.kicad_pro",
+    "filename": "WishmakerDongle.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -546,7 +546,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "mb_adv_1.0.stl",
+      "step": "mb_adv_2.0.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -778,8 +778,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "mb_adv_1.0.kicad_sch",
-        "name": "mb_adv_1.0",
+        "filename": "WishmakerDongle.kicad_sch",
+        "name": "WishmakerDongle",
         "uuid": "14450f0a-6fe1-45c5-a6fe-0b5bd1a1bd63"
       }
     ],
@@ -789,7 +789,7 @@
   "sheets": [
     [
       "14450f0a-6fe1-45c5-a6fe-0b5bd1a1bd63",
-      "mb_adv_1.0"
+      "WishmakerDongle"
     ]
   ],
   "text_variables": {},
