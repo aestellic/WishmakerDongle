@@ -3,13 +3,13 @@
 > [!WARNING]
 > The Wishmaker Dongle is only compatible with certain devices. See [COMPATIBILITY.md](https://github.com/aestellic/WishmakerDongleFirmware/blob/main/COMPATIBILITY.md) in the firmware repo for more info.
 
-The Wishmaker Dongle is a dongle for your GBA which injects multiboot ROMs via link cable.
+The Wishmaker Dongle is an accessory for your GBA which injects multiboot ROMs via link cable.
 
 With it, you can do stuff like [shiny hunt Jirachi without being tethered to a Gamecube](https://bsky.app/profile/cozydelaney.standingintheodds.com/post/3mt42ccd4bk23), boot [Poké Transporter GB](https://github.com/Striaton-Lab-Team/Poke_Transporter_GB), and even [connect your GBA to the internet](https://gblink.io/)!
 
 <img src="images/pcb/pcb_front.png" width="300"/> <img src="images/pcb/pcb_back.png" width="300"/>
 
-If you'd like to buy one and are located in the USA, you can visit my store here (link will be added when store goes live). Otherwise, please see [MANUFACTURING.md](MANUFACTURING.md) for how to build one yourself!
+If you'd like to buy one and are located in the USA, you can visit my store [here](https://ko-fi.com/s/c4bc6d16f0). Otherwise, please see [MANUFACTURING.md](MANUFACTURING.md) for how to build one yourself!
 
 # Usage
 See [SETUP.md](https://github.com/aestellic/WishmakerDongleFirmware/blob/main/SETUP.md) in the firmware repo.
@@ -54,6 +54,7 @@ This project is fully open sourced under the [MIT License](LICENSE).
 See [MANUFACTURING.md](MANUFACTURING.md) and [SCHEMATIC.pdf](SCHEMATIC.pdf)
 
 # Disclaimers
+- Both the hardware and software used in this project is provided as-is, without any warranty. While the Wishmaker Dongle has been tested for proper functionality, the seller is not liable for any damages arising from usage of this device to itself or any device it connects to.
 - This project is neither endorsed nor affiliated with Nintendo, The Pokémon Company, and Game Freak in any way, shape, or form.
 - This device is neither designed to nor capable of circumventing any digital locks.
 - This device is not capable of being used to load a commercial video game onto a Nintendo game console, due to the 256KiB multiboot ROM size limit.
