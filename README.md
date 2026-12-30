@@ -9,7 +9,7 @@ With it, you can do stuff like [shiny hunt Jirachi without being tethered to a G
 
 <img src="images/pcb/pcb_front.png" width="300"/> <img src="images/pcb/pcb_back.png" width="300"/>
 
-If you'd like to buy one and are located in the USA, you can visit my store [here](https://ko-fi.com/s/c4bc6d16f0). Otherwise, please see [MANUFACTURING.md](MANUFACTURING.md) for how to build one yourself!
+If you'd like to buy one and are located in the USA, you can visit my store [here](https://store.aestellic.dev/product/wishmaker-dongle). Otherwise, please see [MANUFACTURING.md](MANUFACTURING.md) for how to build one yourself!
 
 # Usage
 See [SETUP.md](https://github.com/aestellic/WishmakerDongleFirmware/blob/main/SETUP.md) in the firmware repo.
